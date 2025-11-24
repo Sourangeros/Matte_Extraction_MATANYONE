@@ -1,7 +1,40 @@
 __pycache__/
-.vscode/
-.DS_Store
-hugging_face/assets/
-results/
-test_sample/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+matte/
+*.egg-info/
+dist/
+build/
+
+# Model files (large)
 pretrained_models/
+*.pth
+*.pth.tar
+
+# Results
+results/
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Original repo assets
+hugging_face/assets/
+test_sample/
